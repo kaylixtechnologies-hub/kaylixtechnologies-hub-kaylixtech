@@ -1,0 +1,877 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KaylixSoft AuthShield Pro — Personal License Key Generator (Kaylix Technologies)</title>
+  <style>
+    :root {
+      --orange: #F97316;
+      --orange-dark: #EA580C;
+      --blue: #1D4ED8;
+      --navy: #0B2A6F;
+      --black: #0A0A0A;
+      --bg: #F8FAFC;
+      --card: #FFFFFF;
+      --border: #E2E8F0;
+      --text: #0F172A;
+      --muted: #64748B;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: var(--sans);
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      background: var(--navy);
+      border-bottom: 3px solid var(--orange);
+      color: #fff;
+      padding: 16px 24px;
+    }
+    .header-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .brand-title {
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .brand-sub {
+      font-size: 12px;
+      color: #CBD5E1;
+      margin-top: 2px;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(10, 10, 10, 0.55);
+      border: 1px solid rgba(249, 115, 22, 0.6);
+      color: #FDBA74;
+      font-family: var(--mono);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 6px 10px;
+      border-radius: 6px;
+    }
+    main {
+      flex: 1;
+      max-width: 1280px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    .grid-main {
+      display: grid;
+      grid-template-columns: 1.35fr 1fr;
+      gap: 20px;
+      align-items: start;
+    }
+    @media (max-width: 980px) {
+      .grid-main { grid-template-columns: 1fr; }
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+    }
+    .card h2 {
+      margin: 0 0 4px 0;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .card-desc {
+      margin: 0 0 16px 0;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .plans-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+    @media (max-width: 720px) {
+      .plans-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    .plan-btn {
+      text-align: left;
+      padding: 10px;
+      border-radius: 8px;
+      border: 1.5px solid var(--border);
+      background: #fff;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .plan-btn:hover { border-color: #94A3B8; }
+    .plan-btn.active {
+      border-color: var(--blue);
+      background: #EFF6FF;
+      box-shadow: 0 0 0 1px var(--blue);
+    }
+    .plan-code { font-family: var(--mono); font-size: 12px; font-weight: 800; color: var(--orange); }
+    .plan-name { font-size: 12px; font-weight: 700; margin-top: 2px; color: var(--text); }
+    .plan-meta { font-size: 10px; color: var(--muted); margin-top: 2px; }
+    .plan-summary {
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 9px 12px;
+      font-size: 11.5px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    @media (max-width: 640px) {
+      .form-grid { grid-template-columns: 1fr; }
+    }
+    .field { display: flex; flex-direction: column; gap: 5px; }
+    .field.full { grid-column: 1 / -1; }
+    label { font-size: 11.5px; font-weight: 600; color: #334155; }
+    input[type="text"], input[type="email"], input[type="number"], input[type="password"], select {
+      width: 100%;
+      padding: 8px 10px;
+      font-size: 12.5px;
+      border: 1px solid #CBD5E1;
+      border-radius: 7px;
+      background: #fff;
+      color: var(--text);
+    }
+    input.mono, select.mono { font-family: var(--mono); }
+    .presets {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 2px;
+    }
+    .preset-btn {
+      padding: 5px 9px;
+      font-size: 11px;
+      font-weight: 600;
+      border-radius: 6px;
+      border: 1px solid #CBD5E1;
+      background: #fff;
+      color: #334155;
+      cursor: pointer;
+    }
+    .preset-btn.active {
+      background: var(--black);
+      color: #fff;
+      border-color: var(--black);
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 10px 16px;
+      font-size: 12.5px;
+      font-weight: 700;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+      transition: background 0.15s ease;
+    }
+    .btn-orange { background: var(--orange); color: #fff; }
+    .btn-orange:hover { background: var(--orange-dark); }
+    .btn-blue { background: var(--blue); color: #fff; }
+    .btn-blue:hover { background: #1E40AF; }
+    .btn-dark { background: var(--black); color: #fff; }
+    .btn-dark:hover { background: #262626; }
+    .btn-outline {
+      background: #fff;
+      color: var(--text);
+      border: 1px solid #CBD5E1;
+      padding: 6px 10px;
+      font-size: 11.5px;
+    }
+    .btn-outline:hover { background: #F1F5F9; }
+    .cert-box {
+      border: 2px solid rgba(249, 115, 22, 0.7);
+      background: #FFF7ED;
+      border-radius: 10px;
+      padding: 14px;
+      margin-bottom: 16px;
+    }
+    .key-display {
+      background: var(--black);
+      color: #fff;
+      font-family: var(--mono);
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      padding: 10px 12px;
+      border-radius: 7px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin: 8px 0;
+    }
+    .status-box {
+      padding: 12px;
+      border-radius: 8px;
+      font-size: 12px;
+      margin-top: 12px;
+      border: 1px solid transparent;
+    }
+    .status-valid { background: #ECFDF5; border-color: #A7F3D0; color: #065F46; }
+    .status-invalid { background: #FEF2F2; border-color: #FECACA; color: #991B1B; }
+    .secret-bar {
+      background: #0F172A;
+      color: #E2E8F0;
+      border-radius: 10px;
+      padding: 12px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 12px;
+    }
+    .secret-bar input {
+      background: #1E293B;
+      border-color: #334155;
+      color: #fff;
+      max-width: 300px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12px;
+    }
+    th {
+      text-align: left;
+      padding: 9px 10px;
+      border-bottom: 1px solid var(--border);
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    td {
+      padding: 9px 10px;
+      border-bottom: 1px solid #F1F5F9;
+      vertical-align: middle;
+    }
+    .mono-cell { font-family: var(--mono); font-weight: 700; }
+    footer {
+      background: var(--navy);
+      border-top: 2px solid var(--orange);
+      color: #E2E8F0;
+      text-align: center;
+      padding: 12px 20px;
+      font-size: 12px;
+    }
+    footer a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 700;
+    }
+    footer a:hover { text-decoration: underline; }
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: var(--black);
+      color: #fff;
+      border-left: 4px solid var(--orange);
+      padding: 10px 14px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 600;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+      display: none;
+      z-index: 999;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="brand">
+        <svg width="38" height="38" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <path d="M32 3L8 12.5V30.5C8 46.2 18.2 57.6 32 62C45.8 57.6 56 46.2 56 30.5V12.5L32 3Z" fill="#F97316"/>
+          <path d="M32 6.8L11.6 15V30.4C11.6 44 20.3 53.8 32 57.8C43.7 53.8 52.4 44 52.4 30.4V15L32 6.8Z" fill="#0A2259"/>
+          <g fill="#FFFFFF">
+            <rect x="23" y="27.5" width="18" height="4.5" rx="2.25"/>
+            <rect x="17.5" y="22.5" width="4.5" height="14.5" rx="2"/>
+            <rect x="42" y="22.5" width="4.5" height="14.5" rx="2"/>
+          </g>
+        </svg>
+        <div>
+          <div class="brand-title">
+            <span style="color:#F97316;">KaylixSoft</span>
+            <span style="color:#60A5FA;">Auth</span><span style="color:#FFFFFF;">Shield</span>
+            <span style="font-size:13px;font-weight:600;color:#CBD5E1;margin-left:6px;">Personal License Generator</span>
+          </div>
+          <div class="brand-sub">
+            Private Publisher Utility · Kaylix Technologies (+2348060395329) · Offline HMAC-SHA256 Key Issuer
+          </div>
+        </div>
+      </div>
+      <div class="badge">PRIVATE GEN_FILE · DO NOT DISTRIBUTE TO CLIENTS</div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Publisher Signing Secret Configuration -->
+    <div class="secret-bar">
+      <div>
+        <strong style="color:#F97316;">HMAC-SHA256 Signing Secret:</strong>
+        <span style="color:#94A3B8;margin-left:6px;">Matches your server's <code>LICENSE_SIGNING_SECRET</code> (or leave default for standard offline key signing).</span>
+      </div>
+      <div style="display:flex;align-items:center;gap:8px;">
+        <input id="signingSecret" type="password" class="mono" placeholder="Optional custom signing secret..." />
+        <button type="button" class="btn btn-outline" style="background:#1E293B;color:#fff;border-color:#334155;" onclick="toggleSecretVisibility()">Show</button>
+      </div>
+    </div>
+
+    <div class="grid-main">
+      <!-- Left: Key Issuance Form -->
+      <section class="card">
+        <h2>1. Issue Commercial License Key for Client</h2>
+        <p class="card-desc">
+          Select the customer's plan, duration, and optional System Hardware ID from Step 1 of <strong>KaylixSoft_AuthShieldTM_PRO_3.1.4-Setup.exe</strong>.
+        </p>
+
+        <div class="plans-grid" id="plansGrid"></div>
+        <div class="plan-summary" id="planSummary"></div>
+
+        <form id="genForm" class="form-grid">
+          <div class="field full">
+            <label>License Validity Term</label>
+            <div class="presets" id="durationPresets"></div>
+          </div>
+
+          <div class="field">
+            <label for="businessName">Client Gym / Organization Name *</label>
+            <input id="businessName" type="text" required placeholder="e.g. Apex Athletic Club Lagos" />
+          </div>
+          <div class="field">
+            <label for="contactName">Director / Owner Name</label>
+            <input id="contactName" type="text" placeholder="e.g. Dr. Chinedu Okafor" />
+          </div>
+
+          <div class="field">
+            <label for="phone">Client Phone / WhatsApp</label>
+            <input id="phone" type="text" placeholder="+234..." />
+          </div>
+          <div class="field">
+            <label for="email">Client Email Address</label>
+            <input id="email" type="email" placeholder="director@clientgym.com" />
+          </div>
+
+          <div class="field">
+            <label for="branchCity">Branch City / Address</label>
+            <input id="branchCity" type="text" placeholder="e.g. Victoria Island, Lagos" />
+          </div>
+          <div class="field">
+            <label for="hardwareId">Client PC Hardware ID (Optional Lock)</label>
+            <input id="hardwareId" type="text" class="mono" placeholder="Leave blank for Universal or SYS-HW-XXXX-XXXX" />
+          </div>
+
+          <div class="field">
+            <label for="customDays">Custom Duration (Days)</label>
+            <input id="customDays" type="number" class="mono" min="1" max="3650" value="365" />
+          </div>
+          <div class="field">
+            <label for="batchCount">Batch Quantity (1 - 25 Keys)</label>
+            <input id="batchCount" type="number" class="mono" min="1" max="25" value="1" />
+          </div>
+
+          <div class="field full" style="flex-direction:row;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;padding-top:4px;">
+            <label style="display:inline-flex;align-items:center;gap:8px;cursor:pointer;">
+              <input id="genHqId" type="checkbox" checked />
+              <span>Also generate Multi-Branch HQ Master Network ID (KXS-HQ-...)</span>
+            </label>
+            <button type="submit" class="btn btn-orange">Generate Signed License Key</button>
+          </div>
+        </form>
+      </section>
+
+      <!-- Right: Generated Certificate + Verifier -->
+      <div style="display:flex;flex-direction:column;gap:20px;">
+        <section class="card" id="latestCard" style="display:none;">
+          <h2 style="color:#EA580C;">Generated License Certificate</h2>
+          <p class="card-desc">Send the key or drop <code>license.json</code> into <code>C:\Program Files\KaylixSoft\AuthShield\data\</code>.</p>
+          <div id="latestList"></div>
+        </section>
+
+        <section class="card">
+          <h2>2. Offline Cryptographic Key Verifier</h2>
+          <p class="card-desc">Verify any generated AuthShield license key's HMAC-SHA256 signature and PC Hardware / Motherboard ID anti-fraud binding. Installed PCs compare against the central Kaylix Technologies License Registry and block cloned machines automatically.</p>
+          <div class="form-grid">
+            <div class="field full">
+              <label for="verifyKey">License Key</label>
+              <input id="verifyKey" type="text" class="mono" placeholder="PROF-XXXX-XXXX-CHK4" />
+            </div>
+            <div class="field full">
+              <label for="verifyHw">Client PC Hardware / Motherboard ID (Anti-Fraud Lock)</label>
+              <input id="verifyHw" type="text" class="mono" placeholder="SYS-HW-XXXX-XXXX (or leave blank for Universal key)" />
+            </div>
+            <div class="field full">
+              <button type="button" class="btn btn-blue" onclick="verifyInputKey()">Verify Cryptographic Signature</button>
+            </div>
+          </div>
+          <div id="verifyOutput"></div>
+        </section>
+      </div>
+    </div>
+
+    <!-- Personal Issued Key History (Saved locally in this browser only) -->
+    <section class="card">
+      <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px;">
+        <div>
+          <h2>3. Personal Issued Key Ledger (Stored Locally on Your PC)</h2>
+          <p class="card-desc" style="margin-bottom:0;">Tracks every client key you issue from this browser. Export CSV regularly for your records.</p>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;">
+          <input id="searchInput" type="text" placeholder="Search key, client, HWID..." style="width:210px;" oninput="renderHistory()" />
+          <button type="button" class="btn btn-outline" onclick="exportCsv()">Export CSV</button>
+          <button type="button" class="btn btn-outline" style="color:#B91C1C;" onclick="clearHistory()">Clear Local Ledger</button>
+        </div>
+      </div>
+      <div style="overflow-x:auto;">
+        <table>
+          <thead>
+            <tr>
+              <th>License Key &amp; HQ ID</th>
+              <th>Plan</th>
+              <th>Client / Gym</th>
+              <th>Hardware Lock</th>
+              <th>Validity</th>
+              <th style="text-align:right;">Actions</th>
+            </tr>
+          </thead>
+          <tbody id="historyBody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Powered By <a href="http://kaylixtechnologies.onrender.com" target="_blank" rel="noopener noreferrer"><span style="color:#F97316;">Kaylix</span> Technologies</a> · +2348060395329 · KaylixSoft AuthShield Pro Commercial Suite
+  </footer>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    const APP_VERSION = '3.3.1';
+    const STORAGE_KEY = 'kaylixsoft_authshield_personal_keygen_ledger_v1';
+    const DEFAULT_OFFLINE_SEED = 'KaylixSoft-AuthShield-Gymnastic-Pro-3.3.1-OfflineIssuer';
+
+    const PLANS = [
+      { code: 'TRAL', label: 'Free Trial', pricing: '14-Day Eval · ₦0', capacity: '1 Gate · 2 Staff PCs · 50 Members', branches: 1, gates: 1, members: 50 },
+      { code: 'BASC', label: 'Basic', pricing: '₦10k/mo · ₦100k/yr · ₦220k life', capacity: '2 Gates · 3 Staff PCs · 300 Members', branches: 1, gates: 2, members: 300 },
+      { code: 'STND', label: 'Standard', pricing: '₦25k/mo · ₦250k/yr · ₦450k life', capacity: '6 Gates · 10 Staff · 1,500 Members + /staff POS', branches: 1, gates: 6, members: 1500 },
+      { code: 'PROF', label: 'Professional', pricing: '₦40k/mo · ₦400k/yr · ₦750k life', capacity: '16 Gates · Unlimited Members · Up to 4 Branches', branches: 4, gates: 16, members: 999999 },
+      { code: 'ENTR', label: 'Enterprise', pricing: '₦55k/mo · ₦550k/yr · ₦1M life', capacity: 'Unlimited Gates & Members · Up to 10+ Branches', branches: 10, gates: 9999, members: 999999 }
+    ];
+
+    const PRESETS = [
+      { label: '14 Days (Trial)', days: 14, perpetual: false },
+      { label: '30 Days', days: 30, perpetual: false },
+      { label: '90 Days', days: 90, perpetual: false },
+      { label: '180 Days', days: 180, perpetual: false },
+      { label: '1 Year (365d)', days: 365, perpetual: false },
+      { label: '2 Years', days: 730, perpetual: false },
+      { label: 'Lifetime', days: 0, perpetual: true }
+    ];
+
+    let selectedPlan = 'PROF';
+    let isPerpetual = false;
+    let durationDays = 365;
+    let ledger = [];
+
+    try {
+      ledger = JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
+    } catch { ledger = []; }
+
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.style.display = 'block';
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => { el.style.display = 'none'; }, 2400);
+    }
+
+    function toggleSecretVisibility() {
+      const input = document.getElementById('signingSecret');
+      input.type = input.type === 'password' ? 'text' : 'password';
+    }
+
+    function randomSeg(len = 4) {
+      const alphabet = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+      const arr = new Uint8Array(len);
+      crypto.getRandomValues(arr);
+      let out = '';
+      for (let i = 0; i < len; i++) out += alphabet[arr[i] % alphabet.length];
+      return out;
+    }
+
+    async function hmacHex(secret, message) {
+      const enc = new TextEncoder();
+      const key = await crypto.subtle.importKey(
+        'raw',
+        enc.encode(secret),
+        { name: 'HMAC', hash: 'SHA-256' },
+        false,
+        ['sign']
+      );
+      const sig = await crypto.subtle.sign('HMAC', key, enc.encode(message));
+      return Array.from(new Uint8Array(sig)).map(b => b.toString(16).padStart(2, '0')).join('').toUpperCase();
+    }
+
+    function getActiveSecret() {
+      const custom = document.getElementById('signingSecret').value.trim();
+      return custom.length >= 8 ? custom : DEFAULT_OFFLINE_SEED;
+    }
+
+    function resolveTenureCode(days, perpetual) {
+      if (perpetual || days <= 0) return 'LF';
+      if (days === 7) return '7D';
+      if (days === 14) return '14D';
+      if (days === 30) return '1M';
+      if (days === 90) return '3M';
+      if (days === 180) return '6M';
+      if (days === 365) return '1Y';
+      if (days === 730) return '2Y';
+      if (days === 1095) return '3Y';
+      return `${Math.max(1, Math.min(3650, Math.round(days)))}D`;
+    }
+
+    async function computeTag4(planCode, seg1, seg2, hwId) {
+      const hw = (hwId || '').trim().toUpperCase() || 'UNIVERSAL';
+      const hex = await hmacHex(getActiveSecret(), `${planCode}|${seg1}|${seg2}|${hw}|v${APP_VERSION}`);
+      return hex.slice(0, 4);
+    }
+
+    async function computeTag5(planCode, seg1, seg2, tenureCode, hwId) {
+      const hw = (hwId || '').trim().toUpperCase() || 'UNIVERSAL';
+      const hex = await hmacHex(getActiveSecret(), `${planCode}|${seg1}|${seg2}|${tenureCode}|${hw}|v${APP_VERSION}`);
+      return hex.slice(0, 4);
+    }
+
+    function renderPlans() {
+      const grid = document.getElementById('plansGrid');
+      grid.innerHTML = PLANS.map(p => `
+        <button type="button" class="plan-btn ${selectedPlan === p.code ? 'active' : ''}" onclick="selectPlan('${p.code}')">
+          <div class="plan-code">${p.code}</div>
+          <div class="plan-name">${p.label}</div>
+          <div class="plan-meta">${p.branches}B · ${p.gates >= 9999 ? 'Unl' : p.gates}G</div>
+        </button>
+      `).join('');
+      const cur = PLANS.find(p => p.code === selectedPlan);
+      document.getElementById('planSummary').innerHTML = `
+        <span><strong>${cur.label} (${cur.code}):</strong> ${cur.capacity}</span>
+        <span style="font-family:var(--mono);font-weight:700;color:var(--blue);">${cur.pricing}</span>
+      `;
+    }
+
+    function renderPresets() {
+      const wrap = document.getElementById('durationPresets');
+      wrap.innerHTML = PRESETS.map(p => {
+        const active = p.perpetual ? isPerpetual : (!isPerpetual && durationDays === p.days);
+        return `<button type="button" class="preset-btn ${active ? 'active' : ''}" onclick="selectPreset(${p.days}, ${p.perpetual})">${p.label}</button>`;
+      }).join('');
+      const daysInput = document.getElementById('customDays');
+      daysInput.disabled = isPerpetual || selectedPlan === 'TRAL';
+      daysInput.value = isPerpetual ? 0 : durationDays;
+    }
+
+    function selectPlan(code) {
+      selectedPlan = code;
+      if (code === 'TRAL') {
+        isPerpetual = false;
+        durationDays = 14;
+        document.getElementById('genHqId').checked = false;
+      } else {
+        if (durationDays === 14) durationDays = 365;
+        document.getElementById('genHqId').checked = (code === 'PROF' || code === 'ENTR');
+      }
+      renderPlans();
+      renderPresets();
+    }
+
+    function selectPreset(days, perpetual) {
+      if (selectedPlan === 'TRAL') {
+        isPerpetual = false;
+        durationDays = 14;
+      } else {
+        isPerpetual = perpetual;
+        durationDays = days;
+      }
+      renderPresets();
+    }
+
+    function buildCertText(rec) {
+      return [
+        `KAYLIXSOFT AUTHSHIELD PRO — COMMERCIAL LICENSE CERTIFICATE`,
+        `==========================================================`,
+        `Client / Gym   : ${rec.businessName}`,
+        rec.contactName ? `Director       : ${rec.contactName}` : null,
+        rec.branchCity ? `Branch / City  : ${rec.branchCity}` : null,
+        `Plan Tier      : ${rec.planName}`,
+        `License Key    : ${rec.licenseKey}`,
+        rec.hqNetworkId ? `HQ Network ID  : ${rec.hqNetworkId}` : null,
+        `Hardware Lock  : ${rec.hardwareId || 'Universal (Any PC)'}`,
+        `Validity       : ${rec.isPerpetual ? 'Lifetime / Perpetual' : 'Expires ' + new Date(rec.expiresAt).toLocaleDateString()}`,
+        `Publisher      : Kaylix Technologies (+2348060395329 | http://kaylixtechnologies.onrender.com)`,
+        `Signature      : ${rec.signatureHash.slice(0, 24)}`
+      ].filter(Boolean).join('\n');
+    }
+
+    function copyText(text, label) {
+      navigator.clipboard.writeText(text).then(() => showToast(`Copied ${label} to clipboard`));
+    }
+
+    function downloadLicenseJson(id) {
+      const rec = ledger.find(x => x.id === id);
+      if (!rec) return;
+      const payload = {
+        product: 'KaylixSoft AuthShield Gymnastic Pro',
+        version: APP_VERSION,
+        publisher: 'Kaylix Technologies',
+        publisherUrl: 'http://kaylixtechnologies.onrender.com',
+        publisherPhone: '+2348060395329',
+        licenseMode: rec.planCode === 'TRAL' ? 'trial' : 'new_key',
+        planCode: rec.planCode,
+        planName: rec.planName,
+        licenseKey: rec.licenseKey,
+        hqNetworkId: rec.hqNetworkId || undefined,
+        hardwareId: rec.hardwareId || 'UNIVERSAL',
+        businessName: rec.businessName,
+        contactName: rec.contactName,
+        phone: rec.phone,
+        email: rec.email,
+        branchCity: rec.branchCity,
+        isPerpetual: rec.isPerpetual,
+        issuedAt: rec.issuedAt,
+        expiresAt: rec.expiresAt,
+        signatureHash: rec.signatureHash
+      };
+      const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `license-${rec.licenseKey}.json`;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      URL.revokeObjectURL(url);
+    }
+
+    document.getElementById('customDays').addEventListener('input', (e) => {
+      durationDays = Math.max(1, Math.min(3650, Number(e.target.value) || 365));
+      isPerpetual = false;
+      renderPresets();
+    });
+
+    document.getElementById('genForm').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const businessName = document.getElementById('businessName').value.trim();
+      if (!businessName) return;
+      const contactName = document.getElementById('contactName').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const branchCity = document.getElementById('branchCity').value.trim();
+      const hardwareId = document.getElementById('hardwareId').value.trim().toUpperCase();
+      const wantHq = document.getElementById('genHqId').checked;
+      const batch = hardwareId ? 1 : Math.max(1, Math.min(25, Number(document.getElementById('batchCount').value) || 1));
+
+      const plan = PLANS.find(p => p.code === selectedPlan);
+      const issuedAt = new Date().toISOString();
+      const expiresAt = isPerpetual ? null : new Date(Date.now() + durationDays * 86400000).toISOString();
+      const created = [];
+
+      for (let i = 0; i < batch; i++) {
+        const s1 = randomSeg(5);
+        const s2 = randomSeg(5);
+        const tenureCode = resolveTenureCode(plan.code === 'TRAL' ? 14 : durationDays, isPerpetual);
+        const tag = await computeTag5(plan.code, s1, s2, tenureCode, hardwareId);
+        const licenseKey = `${plan.code}-${s1}-${s2}-${tenureCode}-${tag}`;
+        const signatureHash = await hmacHex(getActiveSecret(), `${licenseKey}|${hardwareId || 'UNIVERSAL'}`);
+        const hqNetworkId = wantHq ? `KXS-HQ-${randomSeg(4)}-${randomSeg(4)}` : '';
+        const rec = {
+          id: `${Date.now()}-${i}-${s1}`,
+          licenseKey,
+          hqNetworkId,
+          planCode: plan.code,
+          planName: `${plan.label} (${plan.code})`,
+          businessName: batch > 1 ? `${businessName} #${i + 1}` : businessName,
+          contactName,
+          phone,
+          email,
+          branchCity,
+          hardwareId,
+          isPerpetual,
+          durationDays,
+          issuedAt,
+          expiresAt,
+          signatureHash
+        };
+        created.push(rec);
+        ledger.unshift(rec);
+      }
+
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(ledger.slice(0, 500)));
+      renderLatest(created);
+      renderHistory();
+      if (created[0]) {
+        document.getElementById('verifyKey').value = created[0].licenseKey;
+        document.getElementById('verifyHw').value = created[0].hardwareId || '';
+      }
+      showToast(`Generated ${created.length} signed ${plan.code} key${created.length > 1 ? 's' : ''}`);
+    });
+
+    function escapeHtml(str) {
+      return String(str || '').replace(/[&<>"']/g, m => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[m]));
+    }
+
+    function renderLatest(items) {
+      const card = document.getElementById('latestCard');
+      card.style.display = 'block';
+      document.getElementById('latestList').innerHTML = items.map(rec => `
+        <div class="cert-box">
+          <div style="display:flex;justify-content:space-between;align-items:center;font-size:12px;">
+            <strong>${escapeHtml(rec.businessName)}</strong>
+            <span style="font-family:var(--mono);font-weight:800;color:var(--blue);">${rec.planCode}</span>
+          </div>
+          <div class="key-display">
+            <span>${escapeHtml(rec.licenseKey)}</span>
+            <button type="button" class="btn btn-outline" style="background:rgba(255,255,255,0.12);color:#fff;border-color:rgba(255,255,255,0.2);" onclick="copyText('${rec.licenseKey}', 'License Key')">Copy Key</button>
+          </div>
+          ${rec.hqNetworkId ? `<div style="font-family:var(--mono);font-size:11.5px;margin-bottom:6px;color:#1E3A8A;">HQ Network ID: <strong>${escapeHtml(rec.hqNetworkId)}</strong> <button type="button" class="btn btn-outline" style="padding:2px 6px;font-size:10.5px;margin-left:6px;" onclick="copyText('${rec.hqNetworkId}', 'HQ ID')">Copy</button></div>` : ''}
+          <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;font-size:11px;color:#475569;">
+            <span>HW: <code>${escapeHtml(rec.hardwareId || 'Universal')}</code> · ${rec.isPerpetual ? 'Lifetime' : 'Exp ' + new Date(rec.expiresAt).toLocaleDateString()}</span>
+            <div style="display:flex;gap:6px;">
+              <button type="button" class="btn btn-outline" onclick='copyText(${JSON.stringify(buildCertText(rec))}, "Certificate")'>Copy Certificate</button>
+              <button type="button" class="btn btn-outline" style="color:#EA580C;" onclick="downloadLicenseJson('${rec.id}')">Download license.json</button>
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    async function verifyInputKey() {
+      const key = document.getElementById('verifyKey').value.trim().toUpperCase();
+      const hw = document.getElementById('verifyHw').value.trim().toUpperCase();
+      const out = document.getElementById('verifyOutput');
+      const m5 = key.match(/^(TRAL|BASC|STND|PROF|ENTR)-([A-Z0-9]{5})-([A-Z0-9]{5})-([A-Z0-9]{2,5})-([A-F0-9]{4})$/);
+      const m4 = !m5 ? key.match(/^(TRAL|BASC|STND|PROF|ENTR)-([A-Z0-9]{4})-([A-Z0-9]{4})-([A-F0-9]{4})$/) : null;
+      if (!m5 && !m4) {
+        out.innerHTML = `<div class="status-box status-invalid"><strong>INVALID FORMAT:</strong> Expected 5-chunk key PLAN-XXXXX-XXXXX-TENURE-CHK4 (e.g. PROF-8F4K9-2M7P3-1Y-A7F1) or legacy 4-chunk key.</div>`;
+        return;
+      }
+      const planCode = m5 ? m5[1] : m4[1];
+      const s1 = m5 ? m5[2] : m4[2];
+      const s2 = m5 ? m5[3] : m4[3];
+      const tenureCode = m5 ? m5[4] : 'LEGACY';
+      const tag = m5 ? m5[5] : m4[4];
+      const hwTag = hw ? (m5 ? await computeTag5(planCode, s1, s2, tenureCode, hw) : await computeTag4(planCode, s1, s2, hw)) : null;
+      const univTag = m5 ? await computeTag5(planCode, s1, s2, tenureCode, '') : await computeTag4(planCode, s1, s2, '');
+      const localMatch = ledger.find(r => r.licenseKey === key);
+
+      if (hwTag && hwTag === tag) {
+        out.innerHTML = `<div class="status-box status-valid"><strong>AUTHENTIC HARDWARE-LOCKED KEY (${planCode} · ${tenureCode}):</strong> HMAC-SHA256 signature verified for Hardware ID <code>${escapeHtml(hw)}</code>.${localMatch ? `<br/>Client: <strong>${escapeHtml(localMatch.businessName)}</strong>` : ''}</div>`;
+      } else if (univTag === tag) {
+        out.innerHTML = `<div class="status-box status-valid"><strong>AUTHENTIC UNIVERSAL KEY (${planCode} · ${tenureCode}):</strong> HMAC-SHA256 signature verified for any client PC.${localMatch ? `<br/>Client: <strong>${escapeHtml(localMatch.businessName)}</strong>` : ''}</div>`;
+      } else {
+        out.innerHTML = `<div class="status-box status-invalid"><strong>SIGNATURE FAILED:</strong> Key does not match the active HMAC-SHA256 signing secret or Hardware ID lock.</div>`;
+      }
+    }
+
+    function renderHistory() {
+      const q = document.getElementById('searchInput').value.trim().toLowerCase();
+      const tbody = document.getElementById('historyBody');
+      const rows = ledger.filter(r => !q || `${r.licenseKey} ${r.hqNetworkId} ${r.businessName} ${r.contactName} ${r.hardwareId} ${r.email}`.toLowerCase().includes(q));
+      if (!rows.length) {
+        tbody.innerHTML = `<tr><td colspan="6" style="text-align:center;padding:24px;color:var(--muted);">No keys in your local ledger yet. Generate a key above.</td></tr>`;
+        return;
+      }
+      tbody.innerHTML = rows.map(r => `
+        <tr>
+          <td class="mono-cell">
+            <div>${escapeHtml(r.licenseKey)}</div>
+            ${r.hqNetworkId ? `<div style="font-size:10.5px;color:var(--blue);">HQ: ${escapeHtml(r.hqNetworkId)}</div>` : ''}
+          </td>
+          <td class="mono-cell" style="color:var(--orange);">${escapeHtml(r.planCode)}</td>
+          <td>
+            <div style="font-weight:700;">${escapeHtml(r.businessName)}</div>
+            <div style="font-size:11px;color:var(--muted);">${escapeHtml([r.contactName, r.branchCity, r.phone].filter(Boolean).join(' · ') || 'Direct Issue')}</div>
+          </td>
+          <td class="mono-cell" style="font-size:11px;">${escapeHtml(r.hardwareId || 'Universal')}</td>
+          <td style="font-family:var(--mono);font-size:11px;">${r.isPerpetual ? 'Lifetime' : new Date(r.expiresAt).toLocaleDateString()}</td>
+          <td style="text-align:right;white-space:nowrap;">
+            <button type="button" class="btn btn-outline" onclick="copyText('${r.licenseKey}', 'Key')">Copy</button>
+            <button type="button" class="btn btn-outline" onclick="downloadLicenseJson('${r.id}')">license.json</button>
+          </td>
+        </tr>
+      `).join('');
+    }
+
+    function exportCsv() {
+      if (!ledger.length) return;
+      const safe = (v) => {
+        const s = String(v ?? '');
+        const g = /^[=+\-@\t\r]/.test(s) ? `'${s}` : s;
+        return `"${g.replace(/"/g, '""')}"`;
+      };
+      const head = ['License Key', 'HQ Network ID', 'Plan', 'Business Name', 'Contact', 'Phone', 'Email', 'City', 'Hardware ID', 'Issued At', 'Expires At'];
+      const lines = [head, ...ledger.map(r => [r.licenseKey, r.hqNetworkId, r.planCode, r.businessName, r.contactName, r.phone, r.email, r.branchCity, r.hardwareId || 'UNIVERSAL', r.issuedAt, r.isPerpetual ? 'LIFETIME' : r.expiresAt])];
+      const blob = new Blob([lines.map(r => r.map(safe).join(',')).join('\n')], { type: 'text/csv;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `KaylixSoft-Personal-License-Ledger-${new Date().toISOString().slice(0,10)}.csv`;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      URL.revokeObjectURL(url);
+    }
+
+    function clearHistory() {
+      if (!ledger.length) return;
+      ledger = [];
+      localStorage.removeItem(STORAGE_KEY);
+      renderHistory();
+      showToast('Cleared local browser ledger');
+    }
+
+    renderPlans();
+    renderPresets();
+    renderHistory();
+  </script>
+</body>
+</html>

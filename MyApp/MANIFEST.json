@@ -1,0 +1,70 @@
+{
+  "product": "KaylixSoft AuthShield Pro",
+  "setupFilename": "KaylixSoft_AuthShieldTM_PRO_3.1.4-Setup.exe",
+  "setupRelease": "3.1.4",
+  "coreVersion": "3.3.1",
+  "publisher": "Kaylix Technologies",
+  "publisherUrl": "http://kaylixtechnologies.onrender.com",
+  "publisherPhone": "+2348060395329",
+  "organizationName": "KaylixSoft AuthShield Commercial Edition",
+  "licenseTier": "enterprise",
+  "port": 3000,
+  "includeNgrok": true,
+  "includeKioskShortcut": true,
+  "hasCompiledDist": true,
+  "bundledProjectFiles": 86,
+  "pe32Validation": {
+    "valid": true,
+    "architecture": "x86-64 (AMD64)",
+    "subsystem": "Windows GUI (PE32+)",
+    "peMagic": "0x020b",
+    "sectionCount": 4,
+    "checksumStored": "0x018D1B6C",
+    "checksumComputed": "0x018D1B6C",
+    "checksumMatch": true,
+    "hasImportTable": true,
+    "hasUacManifest": true,
+    "overlayZipOffset": 5120,
+    "overlayZipValid": true,
+    "totalBytes": 25971651,
+    "sha256": "2f8002ee452ed67984d7a4b36af9cf2fdb20822c3dc17f37307caa9241d24147",
+    "errors": []
+  },
+  "builtAt": "2026-11-29T20:23:39.289Z",
+  "finalAppFiles": [
+    "final_app/KaylixSoft_AuthShieldTM_PRO_3.1.4-Setup.exe",
+    "final_app/Readme.txt"
+  ],
+  "artifacts": [
+    {
+      "name": "KaylixSoft_AuthShieldTM_PRO_3.1.4-Setup.exe",
+      "relativePath": "MyApp/KaylixSoft_AuthShieldTM_PRO_3.1.4-Setup.exe",
+      "sizeBytes": 25971651,
+      "sha256": "2f8002ee452ed67984d7a4b36af9cf2fdb20822c3dc17f37307caa9241d24147"
+    },
+    {
+      "name": "Readme.txt",
+      "relativePath": "MyApp/Readme.txt",
+      "sizeBytes": 2726,
+      "sha256": "0adf72de9ff48195ba38d228794041323b764e508fb2d7a8e2db49486f9da7a2"
+    },
+    {
+      "name": "KaylixSoft_AuthShieldTM_PRO_3.1.4_FinalApp.zip",
+      "relativePath": "MyApp/KaylixSoft_AuthShieldTM_PRO_3.1.4_FinalApp.zip",
+      "sizeBytes": 25977800,
+      "sha256": "ec4243497b024fa8e3b30c023f5ddde7c50c601949e70a4d80041f8ba5623570"
+    },
+    {
+      "name": "AuthShield-KaylixSoft-Setup-v3.3.1.sh",
+      "relativePath": "MyApp/AuthShield-KaylixSoft-Setup-v3.3.1.sh",
+      "sizeBytes": 34894985,
+      "sha256": "b4e0c5b77fc8955b57500f300f78ed8a3dbb5a56fa3d43c6faebe95aec92381d"
+    },
+    {
+      "name": "AuthShield-Setup-v3.3.1.iss",
+      "relativePath": "MyApp/AuthShield-Setup-v3.3.1.iss",
+      "sizeBytes": 5100,
+      "sha256": "65b6b9b7007264a37e7069ff3494a90864aff4984d54a33009fb754da3282637"
+    }
+  ]
+}

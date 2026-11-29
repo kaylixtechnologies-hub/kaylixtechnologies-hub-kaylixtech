@@ -1,0 +1,47 @@
+{
+  "product": "KaylixSoft AuthShield Gymnastic Pro",
+  "version": "3.3.1",
+  "publisher": "Kaylix Technologies",
+  "publisherUrl": "http://kaylixtechnologies.onrender.com",
+  "publisherPhone": "+2348060395329",
+  "organizationName": "KaylixSoft Fitness Group",
+  "licenseTier": "Professional",
+  "port": 3000,
+  "includeNgrok": true,
+  "includeKioskShortcut": true,
+  "hasCompiledDist": true,
+  "bundledProjectFiles": 59,
+  "builtAt": "2026-11-28T19:48:26.124Z",
+  "artifacts": [
+    {
+      "name": "KAYLIXSOFT_AUTHSHIELD_GYMNASTIC_PRO_3.3.1_SETUP.cmd",
+      "relativePath": "MyApp/KAYLIXSOFT_AUTHSHIELD_GYMNASTIC_PRO_3.3.1_SETUP.cmd",
+      "sizeBytes": 12403107,
+      "sha256": "ee7d9288a45fd15a5c914aaed6df050a86c500ab591237295d61bace2a4b04e5"
+    },
+    {
+      "name": "AuthShield-KaylixSoft-Setup-v3.3.1.sh",
+      "relativePath": "MyApp/AuthShield-KaylixSoft-Setup-v3.3.1.sh",
+      "sizeBytes": 12266575,
+      "sha256": "950b757b3eacb1905f16ff29491e865573464ab2f3e335f1b33a776a08b494e6"
+    },
+    {
+      "name": "AuthShield-Setup-v3.3.1.iss",
+      "relativePath": "MyApp/AuthShield-Setup-v3.3.1.iss",
+      "sizeBytes": 3953,
+      "sha256": "deb50436d07d928b6aafe1d04c320e13114ebecde880eadfd6f01bd7c8b18ab3"
+    },
+    {
+      "name": "KAYLIXSOFT_AUTHSHIELD_GYMNASTIC_PRO_3.3.1_MyApp.zip",
+      "relativePath": "MyApp/KAYLIXSOFT_AUTHSHIELD_GYMNASTIC_PRO_3.3.1_MyApp.zip",
+      "sizeBytes": 18636896,
+      "sha256": "26de1b6432dc74de4a8333a60a4f4edf4d239fa0b90156b6136812448e1eed5d"
+    },
+    {
+      "name": "Readme.txt",
+      "relativePath": "MyApp/Readme.txt",
+      "sizeBytes": 2728,
+      "sha256": "0f02b5a0636eb8749f51a60c85c0887b3045ba56fea085753ebba9f3d5a41d96"
+    }
+  ]
+}

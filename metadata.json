@@ -1,0 +1,6 @@
+{
+  "name": "KaylixSoft AuthShield",
+  "description": "Enterprise gym center management and biometric security access control suite with multi-method authentication, encrypted audit logging, automated 3-day subscription expiration alerts, equipment maintenance tracking, and multi-site ngrok remote monitoring.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
